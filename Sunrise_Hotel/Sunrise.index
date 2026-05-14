@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Sunrise Grand Resort – Luxury Hotel</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Sunrise Resort, a luxury hotel offering suites, fine dining, spa, and ocean-view experiences.">
+  <link rel="stylesheet" href="Sunrise.css">
+  <script src="Sunrise.js" defer></script>
+</head>
+<body>
+  <header>
+    <h1>Sunrise Grand Resort</h1>
+    <nav>
+      <ul>
+		<li><a href="Sunrise.html">Index</a></li>  <!-- internal -->
+        <li><a href="About.html">About</a></li>          <!-- internal -->
+        <li><a href="Gallery.html">Gallery</a></li>      <!-- internal -->
+        <li><a href="Amenities.html">Amenities</a></li>  <!-- internal -->
+        <li><a href="Contact.html">Reservations</a></li> <!-- form page -->
+        <li><a href="https://www.tripadvisor.com/" target="_blank">Tripadvisor</a></li> <!-- external -->
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section>
+      <h2>Welcome to Coastal Luxury</h2>
+      <p>
+        Sunrise Grand Resort is a five-star luxury hotel overlooking the sparkling coastline of southern Florida.
+        From ocean-view suites to world-class dining and spa experiences, every detail is designed
+        for your comfort and relaxation.
+      </p>
+
+      <hr>
+
+      <h3>Lobby Highlight</h3>
+      <p>Our grand lobby welcomes guests with marble floors, crystal chandeliers, and warm concierge service.</p>
+      <img src="images/lobby.jpg" alt="Luxurious hotel lobby with chandelier and seating" class="rounded-img">
+
+      <br>
+    </section>
+
+    <section>
+      <h2>Enhance Your Stay</h2>
+      <p id="tipText">Click below to reveal a guest experience tip.</p>
+      <button id="tipButton">Show Resort Tip</button>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Sunrise Grand Resort &bull; This site is a student project.</p>
+  </footer>
+</body>
+</html>
